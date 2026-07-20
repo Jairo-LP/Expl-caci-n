@@ -1,0 +1,234 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: 'Times New Roman', serif;
+    color: #333;
+    line-height: 1.6;
+}
+
+
+header {
+    background-color: #242456;
+    padding: 15px 20px;
+}
+
+.navegacion {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.titulo {
+    font-family: Arial, sans-serif;
+    color: #fff;
+    font-size: 28px;
+}
+
+.titulo span {
+    color: #f39c12;
+}
+
+.enlaces {
+    display: flex;
+    gap: 20px;
+}
+
+.enlaces a {
+    color: #fff;
+    text-decoration: none;
+    font-size: 16px;
+    padding: 5px 10px;
+    border-radius: 4px;
+    transition: background-color 0.3s;
+}
+
+
+.nosotros {
+    text-align: center;
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+}
+
+
+
+.nosotros img {
+    border-radius: 50%;
+    margin-bottom: 15px;
+}
+
+.texto {
+    max-width: 600px;
+    margin: 0 auto;
+    color: #555;
+    font-style: italic;
+}
+
+
+.grid-productos {
+    padding: 40px 20px;
+    text-align: center;
+}
+
+
+.grid-productos .producto {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    vertical-align: top;
+    text-align: center;
+    background-color: #fff;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+}
+
+.objeto {
+    color: #a56262;
+    font-size: 14px;
+}
+
+.lista-producto {
+    list-style: none;
+    padding: 0;
+}
+
+.articulo-nuevo {
+    background-color: #e74c3c;
+    color: #fff;
+    padding: 3px 10px;
+    border-radius: 12px;
+    font-size: 12px;
+    font-weight: bold;
+}
+
+.novedades {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+.novedades p {
+    max-width: 700px;
+    margin: 0 auto 20px;
+    color: #555;
+}
+
+.novedades span {
+    color: #e74c3c;
+    font-weight: bold;
+}
+
+.lista-servicios {
+    list-style: none;
+    padding: 0;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.formulario {
+    padding: 40px 20px;
+    text-align: center;
+    max-width: 500px;
+    margin: 0 auto;
+}
+
+.formulario h3 {
+    color: #242456;
+    font-size: 20px;
+    margin-bottom: 20px;
+}
+
+.formulario label {
+    display: block;
+    text-align: left;
+    margin-bottom: 5px;
+    color: #555;
+    font-size: 14px;
+}
+
+.formulario input {
+    width: 100%;
+    padding: 10px;
+    margin-bottom: 15px;
+    border: 1px solid #ccc;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.formulario button {
+    background-color: #242456;
+    color: #fff;
+    padding: 10px 30px;
+    border: none;
+    border-radius: 4px;
+    font-size: 16px;
+    cursor: pointer;
+}
+
+.formulario button:hover {
+    background-color: #1a1a40;
+}
+
+.grid-contactos {
+    padding: 40px 20px;
+    background-color: #f9f9f9;
+    text-align: center;
+}
+
+
+
+.contacto-item {
+    margin-bottom: 20px;
+}
+
+.referencia {
+    font-weight: bold;
+    color: #242456;
+    font-size: 16px;
+}
+
+.ubicacion {
+    color: #27ae60;
+    font-weight: bold;
+}
+
+.numero-what {
+    color: #25D366;
+    font-weight: bold;
+    font-size: 18px;
+}
+
+.numero-casa {
+    color: #242456;
+    font-weight: bold;
+}
+
+.redes {
+    display: inline-block;
+    margin-top: 10px;
+    padding: 8px 20px;
+    background-color: #E1306C;
+    color: #fff;
+    text-decoration: none;
+    border-radius: 4px;
+    font-size: 14px;
+}
+
+.redes:hover {
+    background-color: #c13584;
+}
+
+footer {
+    background-color: #242456;
+    color: #fff;
+    text-align: center;
+    padding: 20px;
+    font-size: 14px;
+}
